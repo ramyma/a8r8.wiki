@@ -5,5 +5,5 @@ Getting Started
 
 
 Generating Images
-* https://github.com/ramyma/a8r8/wiki/Generating-Images-Text2Image
+* [Generating Images - Text2Image](https://github.com/ramyma/a8r8/wiki/Generating-Images-Text2Image)
 
