@@ -1,6 +1,4 @@
 
-## Key Shortcuts
-
 Key/Combo/Action | Fuctionality
 ---------|----------
  `-` | zoom out canvas
