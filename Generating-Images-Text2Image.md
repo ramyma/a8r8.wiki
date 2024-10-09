@@ -1,4 +1,5 @@
 ![image](https://github.com/user-attachments/assets/dc054192-c2a4-4259-8998-af87a5c4728a)
+
 ![image](https://github.com/user-attachments/assets/be326b2a-6878-4fbd-aa31-b6cd02f8975c)
 
 1. Model
@@ -35,5 +36,52 @@ Samplers and Schedulers
 There is a lot of discussion regarding best Samplers/Schedulers, here are recommendations but feel free to try around. You may also use whatever the model author recommends.
 For SDXL, Pony and SD1.5 use dpmpp_2m_sde_gpu together with karras scheduler
 For Flux use euler and simple, unless you want drawn images, then ddim and ddim uniform
+
+Steps
+For most Flux SDXL, Pony and SD1.5 models usually 20-50 steps is good. 
+SDXLTurbo, Lightning need around 10-15 steps
+Flux.schnell needs only 4
+
+CFG Scale
+Again, there are a lot of opinions on CFG, here are some values that will be fine
+SD1.5 - 7
+SDXL, Pony - 4
+SDXLTurbo, Lightning - 3
+Flux - 1 (if you increase higher numbers gens take longer)
+
+Skimmed CFG
+Experimental feature, use at your own risk https://github.com/Extraltodeus/Skimmed_CFG
+
+![image](https://github.com/user-attachments/assets/80bbf382-c053-488c-9fca-68a8a49459fb)
+
+Width/Height
+SD1.5 - Default 512x512 -> max without artifacts 768x768
+SDXL, Pony and Flux - Default 1024x1024 -> max without artifacts 1536x1536
+-> Regardless of value used it will always resize at least one side to reach that value. So 384x512 would automatically scaled to 768x1024
+If you want to generate larger images, please use the scale below instead and an upscaler, to avoid artifacts.
+
+![image](https://github.com/user-attachments/assets/7e2f6b7e-5237-497f-bb19-7c81c3121b76)
+
+Upscaler appears if Scale slider is on a value other than 1. 
+
+Recommeded Upscalers:
+For realistic images of people: 4x-Ultrasharp
+For realistic images of things: RealESRGAN_x4_plus
+For Anime images: RealESGRAN_x4_plus_anime
+
+Second Pass Denoising:
+Determines how many additional steps will be run after the upscaling is done to reduce noise. 
+
+Use Scaled Dimensions: 
+This means that the final image will be the size that you have underneath Scale
+
+![image](https://github.com/user-attachments/assets/5e80c74a-7230-4631-90b7-bdf2775ad3cd)
+
+Seed:
+For a random seed set this to -1, alternatively if you set a number it will use that number and then generate a random seed afterwards. If turn on the lock, you get the same seed every gen. This can be useful for comparisons. 
+
+Batch Size:
+The amount of images generated in one go. 
+
 
 
