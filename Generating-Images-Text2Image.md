@@ -57,7 +57,9 @@ For realistic images 3-4 is generally good
 For more cartoony images 2-3 might better
 
 ![image](https://github.com/user-attachments/assets/8b8fdd5c-7404-4133-b8d2-ace611ea8299)
+
 Split Render
+
 Injects noise after the render has already started, can greatly improve fidelity of images. 
 Split Ratio is good at 0.55
 Noise Injection Strength, values between 2-5 are good
