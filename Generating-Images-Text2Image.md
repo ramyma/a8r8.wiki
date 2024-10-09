@@ -49,6 +49,19 @@ SDXL, Pony - 4
 SDXLTurbo, Lightning - 3
 Flux - 1 (if you increase higher numbers gens take longer)
 
+![image](https://github.com/user-attachments/assets/a15e4610-c724-4ac0-b1f4-c7cbc9afe1fe)
+
+Flux Guidance
+Also known as Distilled CFG in Forge. 
+For realistic images 3-4 is generally good
+For more cartoony images 2-3 might better
+
+![image](https://github.com/user-attachments/assets/8b8fdd5c-7404-4133-b8d2-ace611ea8299)
+Split Render
+Injects noise after the render has already started, can greatly improve fidelity of images. 
+Split Ratio is good at 0.55
+Noise Injection Strength, values between 2-5 are good
+
 Skimmed CFG
 Experimental feature, use at your own risk https://github.com/Extraltodeus/Skimmed_CFG
 
