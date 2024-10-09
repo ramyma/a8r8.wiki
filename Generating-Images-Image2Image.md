@@ -22,7 +22,7 @@ The mask is black and white, using mask blur you get a greyscale image. This hel
 
 ![image](https://github.com/user-attachments/assets/ddf7d4f4-0bd8-44e7-863f-d0528786ecaf)
 
-Denosing Strength
+Denosing Strength:
 
 
 This value adds a certain amount of noise depending on how high the value is. 
