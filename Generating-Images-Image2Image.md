@@ -13,6 +13,8 @@ First make sure that the Base Layer is selected, then:
 If you want to apply a mask, go to the Mask Layer and draw over whatever you want to change. Please note that if the Mask is too small, it may not be recognized. If you want to inpaint small objects, its generally recommended to upscale the image first, and then inpaint.
 Check Keyboard shortcuts if you want to adjust your brush.
 
+If you want, you can adjust the bounding box to be only on the masked region.
+
 ![image](https://github.com/user-attachments/assets/adf9cc0a-7168-4911-8294-ab218bb7b4ef)
 
 Mask blur:
