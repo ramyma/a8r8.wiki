@@ -1,3 +1,3 @@
 Getting Started
 
-https://github.com/ramyma/a8r8/wiki/Installation-and-update
+[Installation and Update](https://github.com/ramyma/a8r8/wiki/Installation-and-update)
