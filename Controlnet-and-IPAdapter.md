@@ -46,7 +46,7 @@ You can then select them here. Generally either Standard or Plus/Plus-Face are r
 
 Weight Type:
 
-Keep Linear or try playing around with it.
+Linear works well for many things, however if you scroll down there is also style transfer and compositions transfer which work well for these two aspects.
 
 
 IP Adapter Weight:
